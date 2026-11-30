@@ -14,8 +14,6 @@ image_alt: "A man beside a hidden vault containing digital wallets, keys, and in
 translation_key: "dont-tell-your-heirs-what-you-own-yet"
 ---
 
-# Don’t Tell Your Heirs What You Own. Yet.
-
 You have probably heard about the controversial Andic case. One of the richest businessmen in Spain went hiking in Montserrat with his eldest son and never came back.
 
 Isak Andic, the founder of Mango, died on 14 December 2024 after falling more than 100 metres during a walk with his son Jonathan. What was originally treated as a mountain accident later became a homicide investigation, and Jonathan is now being investigated over his father's death. One of the possible motives examined by investigators concerns inheritance: Jonathan's reported request for an advance on his inheritance, and Isak's plans to create a philanthropic foundation that could have received a substantial part of his fortune.
