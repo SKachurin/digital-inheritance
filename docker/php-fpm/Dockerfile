@@ -61,7 +61,7 @@ RUN --mount=type=ssh composer install --no-interaction --prefer-dist \
     && composer dump-autoload -o
 
 
-FROM php:8.3.3-fpm-alpine3.19 AS prod
+FROM php:8.3.37-fpm-alpine3.23 AS prod
 
 WORKDIR /var/www
 

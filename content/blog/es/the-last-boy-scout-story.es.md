@@ -14,8 +14,6 @@ image_alt: "Tres amigos en Miami en 1995 y una pareja mayor cogida de la mano en
 translation_key: "the-last-boy-scout-story"
 ---
 
-# La historia del último boy scout
-
 Miami, 1995. Hacía tanto calor que, pasada la medianoche, el asfalto todavía desprendía el que había acumulado durante el día.
 
 Ben, Mike y Joe estaban de vacaciones, como todos los años desde que terminaron la universidad. Cuatro días juntos, cientos de bares, tres mujeres encantadoras y tres números de teléfono. Todavía no existían WhatsApp ni Instagram, ni llevabas en el móvil los datos de contacto de todas las personas que habías conocido en tu vida.

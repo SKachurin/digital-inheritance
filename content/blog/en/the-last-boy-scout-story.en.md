@@ -14,8 +14,6 @@ image_alt: "Three friends in 1995 Miami and an older couple holding hands on a p
 translation_key: "the-last-boy-scout-story"
 ---
 
-# The Last Boy Scout Story
-
 Miami, 1995. Hot enough that the pavement was still giving the day back after midnight.
 
 Ben, Mike and Joe were on holiday as they had every year since college. Four days together, hundreds of local bars, three very nice women and three telephone numbers. This was before WhatsApp, before Instagram, before your phone politely remembered everybody you had ever met.

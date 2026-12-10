@@ -1,4 +1,4 @@
-FROM nginx:1.25.4-alpine3.18
+FROM nginx:1.30.9-alpine3.24
 
 # Install libcap to enable setting capabilities
 RUN apk add --no-cache libcap && \

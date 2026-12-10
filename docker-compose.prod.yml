@@ -53,6 +53,7 @@ services:
       dockerfile: docker/nginx/Dockerfile
       context: ./
     container_name: digital-nginx
+    restart: unless-stopped
     working_dir: /etc/nginx/
     volumes:
       - ~/.ssh:/root/.ssh
@@ -61,7 +62,7 @@ services:
     environment:
       APP_SECRET: "${APP_SECRET}"
     ports:
-      - "10000:80"
+      - "127.0.0.1:10000:80"
     cap_add:
       - NET_BIND_SERVICE
     networks:
@@ -73,6 +74,7 @@ services:
       context: ./
       target: prod
     container_name: digital-backend
+    restart: unless-stopped
     volumes:
       - ~/.ssh:/root/.ssh
       - /opt/mtls:/opt/mtls:ro
@@ -117,6 +119,7 @@ services:
   digital-mysql:
     image: mysql:8.0.33
     container_name: digital-mysql
+    restart: unless-stopped
     environment:
       MYSQL_ROOT_HOST: '%'
       MYSQL_ROOT_PASSWORD: "${MYSQL_ROOT_PASSWORD}"
