@@ -1,0 +1,48 @@
+ui:
+  title: Hoja de ruta del producto
+  subtitle: Descubre lo que hemos creado y ayúdanos a decidir qué viene después.
+  timeline: Historial de desarrollo
+  next: Vota por las próximas funciones
+  history: Ver el historial completo en GitHub
+  vote: Votar
+  votes: Votos totales
+  note: Tu voto nos ayuda a definir nuestras prioridades.
+  thanks: ¡Gracias por votar!
+  error: No se pudo confirmar tu voto. Actualiza la página e inténtalo de nuevo.
+timeline:
+  - date: "2025-11"
+    title: "Noviembre 2025"
+    description: "Inicio del proyecto"
+
+  - date: "2026-02"
+    title: "Febrero 2026"
+    description: "Sobres seguros • Comprobaciones de actividad"
+
+  - date: "2026-05"
+    title: "Mayo 2026"
+    description: "Protección Multi-KMS • Programa de referidos"
+
+  - date: "2026-08"
+    title: "Agosto 2026"
+    description: "Refuerzo de seguridad • Estado de salud de KMS"
+features:
+  - id: external_audit
+    icon: fa-solid fa-shield-halved
+    title: Auditoría externa
+    description: Quiero una verificación independiente de la seguridad del sistema.
+    votes: 0
+  - id: instagram
+    icon: fa-brands fa-instagram
+    title: Conectar con Instagram
+    description: Quiero recibir mensajes y comprobar mi última conexión en Instagram.
+    votes: 0
+  - id: encryption_api
+    icon: fa-solid fa-code
+    title: API / MCP de cifrado
+    description: Quiero un cifrado robusto con una contraseña fácil de recordar y protección contra ataques de fuerza bruta.
+    votes: 0
+  - id: card_payments
+    icon: fa-solid fa-credit-card
+    title: Suscripciones con Visa / Mastercard
+    description: Quiero pagar mi suscripción en moneda fiduciaria.
+    votes: 0

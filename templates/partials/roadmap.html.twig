@@ -1,0 +1,41 @@
+{% if roadmap is defined and roadmap is not null %}
+    <section class="product-roadmap" id="product-roadmap"
+             data-vote-url="{{ path('roadmap_vote', {'_locale': roadmap_locale}) }}"
+             data-csrf-token="{{ csrf_token('roadmap_vote') }}"
+             data-voted="{{ roadmap_voted ? 'yes' : 'no' }}"
+             data-thanks="{{ roadmap.ui.thanks }}"
+             data-error="{{ roadmap.ui.error }}">
+        <div class="roadmap-heading">
+            <h2>{{ roadmap.ui.title }}</h2>
+            <p>{{ roadmap.ui.subtitle }}</p>
+        </div>
+        <div class="roadmap-columns">
+            <div class="roadmap-history">
+                <h3>{{ roadmap.ui.timeline }}</h3>
+                <ol class="roadmap-timeline">
+                    {% for milestone in roadmap.timeline %}
+                        <li>
+                            <span class="roadmap-dot" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
+                            <div><strong>{{ milestone.title }}</strong><p>{{ milestone.description }}</p></div>
+                        </li>
+                    {% endfor %}
+                </ol>
+                <a class="roadmap-history-link" href="https://github.com/SKachurin/digital-inheritance/commits/" target="_blank" rel="noopener noreferrer">{{ roadmap.ui.history }} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+            <div class="roadmap-voting">
+                <h3>{{ roadmap.ui.next }}</h3>
+                {% for feature in roadmap.features %}
+                    <div class="roadmap-feature">
+                        <span class="roadmap-feature-icon"><i class="{{ feature.icon }}" aria-hidden="true"></i></span>
+                        <div class="roadmap-feature-copy"><strong>{{ feature.title }}</strong><p>{{ feature.description }}</p></div>
+                        <div class="roadmap-feature-actions">
+                            <span class="roadmap-counter" title="{{ roadmap.ui.votes }}"><i class="fa-solid fa-users" aria-hidden="true"></i> <span data-count-for="{{ feature.id }}">{{ feature.votes }}</span></span>
+                            <button type="button" class="btn btn-outline-dark roadmap-vote-button" data-feature-id="{{ feature.id }}" {% if roadmap_voted %}disabled{% endif %}>{{ roadmap.ui.vote }}</button>
+                        </div>
+                    </div>
+                {% endfor %}
+                <p class="roadmap-message" role="status" aria-live="polite">{{ roadmap_voted ? roadmap.ui.thanks : roadmap.ui.note }}</p>
+            </div>
+        </div>
+    </section>
+{% endif %}

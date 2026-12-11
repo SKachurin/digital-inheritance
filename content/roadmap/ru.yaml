@@ -1,0 +1,48 @@
+ui:
+  title: План развития
+  subtitle: Посмотрите, что уже сделано, и помогите выбрать следующие функции.
+  timeline: История разработки
+  next: Голосуйте за новые функции
+  history: Посмотреть всю историю разработки на GitHub
+  vote: Голосовать
+  votes: Всего голосов
+  note: Ваш голос помогает нам определить приоритеты.
+  thanks: Спасибо за ваш голос!
+  error: Не удалось подтвердить голос. Обновите страницу и попробуйте снова.
+timeline:
+  - date: "2025-11"
+    title: "Ноябрь 2025"
+    description: "Старт проекта"
+
+  - date: "2026-02"
+    title: "Февраль 2026"
+    description: "Защищённые конверты • Проверки активности"
+
+  - date: "2026-05"
+    title: "Май 2026"
+    description: "Multi-KMS защита • Реферальная программа"
+
+  - date: "2026-08"
+    title: "Август 2026"
+    description: "Усиление безопасности • Статус KMS"
+features:
+  - id: external_audit
+    icon: fa-solid fa-shield-halved
+    title: Внешний аудит
+    description: Хочу независимого подтверждения безопасности системы.
+    votes: 0
+  - id: instagram
+    icon: fa-brands fa-instagram
+    title: Подключение Instagram
+    description: Хочу получать сообщения и проверять время последней активности в Instagram.
+    votes: 0
+  - id: encryption_api
+    icon: fa-solid fa-code
+    title: API / MCP для шифрования
+    description: Хочу надёжное шифрование с простым запоминающимся паролем и защитой от перебора.
+    votes: 0
+  - id: card_payments
+    icon: fa-solid fa-credit-card
+    title: Подписка через Visa / Mastercard
+    description: Хочу оплачивать подписку фиатными деньгами.
+    votes: 0

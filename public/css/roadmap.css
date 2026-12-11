@@ -1,0 +1,314 @@
+/* Main section — same background and margins as FAQ */
+
+.product-roadmap {
+    background: rgba(250, 250, 250, 0.95);
+    margin: 2rem 9% 3rem;
+    padding: 3rem 3%;
+    color: #222;
+}
+
+
+/* Section heading */
+
+.product-roadmap .roadmap-heading {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.product-roadmap .roadmap-heading h2 {
+    font-size: 3.2rem !important;
+    font-weight: 600;
+    line-height: 1.2;
+    margin: 0 0 1rem !important;
+    padding: 0 !important;
+    color: #222;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+.product-roadmap .roadmap-heading p {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    margin: 0;
+    color: #444;
+}
+
+
+/* Desktop: two columns */
+
+.product-roadmap .roadmap-columns {
+    display: grid;
+    grid-template-columns: minmax(0, 40fr) minmax(0, 60fr);
+    gap: 2rem;
+    align-items: start;
+}
+
+.product-roadmap .roadmap-history,
+.product-roadmap .roadmap-voting {
+    min-width: 0;
+}
+
+.product-roadmap .roadmap-voting {
+    border-left: 1px solid #ddd;
+    padding-left: 2rem;
+}
+
+.product-roadmap h3 {
+    font-size: 1.7rem !important;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0 0 1.5rem !important;
+    padding: 0 !important;
+}
+
+
+/* Development timeline */
+
+.product-roadmap .roadmap-timeline {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem;
+}
+
+.product-roadmap .roadmap-timeline li {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 1.2rem;
+    padding: 0 0 2rem;
+}
+
+.product-roadmap .roadmap-timeline li:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    left: calc(0.65rem - 0.5px);
+    top: 0.65rem;
+    bottom: -0.65rem;
+    width: 1px;
+    background: #777;
+}
+
+.product-roadmap .roadmap-timeline li:last-child {
+    padding-bottom: 0;
+}
+
+.product-roadmap .roadmap-dot {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 1.3rem;
+    width: 1.3rem;
+    height: 1.3rem;
+    border: 2px solid #222;
+    border-radius: 50%;
+    background: #fafafa;
+    color: #222;
+    font-size: 0.65rem;
+    z-index: 1;
+    margin-top: 0.1rem;
+}
+
+.product-roadmap .roadmap-timeline li:first-child .roadmap-dot {
+    background: #222;
+    color: #fff;
+}
+
+.product-roadmap .roadmap-timeline strong {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.product-roadmap .roadmap-timeline p {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #555;
+    margin: 0.2rem 0 0 !important;
+}
+
+.product-roadmap .roadmap-history-link {
+    display: inline-block;
+    font-size: 1rem;
+    color: #222;
+    text-decoration: underline;
+}
+
+
+/* Feature cards */
+
+.product-roadmap .roadmap-feature {
+    display: grid;
+    grid-template-columns: 2.8rem minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.9rem;
+    padding: 0.9rem;
+    margin-bottom: 0.7rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: #fafafa;
+}
+
+.product-roadmap .roadmap-feature-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.8rem;
+    height: 2.8rem;
+    border-radius: 6px;
+    background: #eee;
+    font-size: 1.4rem;
+    color: #222;
+}
+
+.product-roadmap .roadmap-feature-copy {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.product-roadmap .roadmap-feature-copy strong {
+    display: block;
+    font-size: 1.1rem;
+    line-height: 1.4;
+    font-weight: 700;
+}
+
+.product-roadmap .roadmap-feature-copy p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+    color: #555;
+    margin: 0.2rem 0 0 !important;
+}
+
+
+/* Vote counter and button */
+
+.product-roadmap .roadmap-feature-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.product-roadmap .roadmap-counter {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: 5px;
+    background: #eee;
+    font-size: 0.9rem;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.product-roadmap .roadmap-vote-button {
+    font-size: 1rem !important;
+    padding: 0.4rem 0.8rem !important;
+    min-width: 4.5rem;
+    min-height: 2.4rem;
+    margin: 0 !important;
+    white-space: nowrap;
+}
+
+.product-roadmap .roadmap-vote-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.product-roadmap .roadmap-message {
+    font-size: 0.95rem;
+    font-style: italic;
+    color: #666;
+    margin: 1rem 0 0 !important;
+}
+
+
+/* Mobile: same outer margins as FAQ, stacked columns */
+
+@media (max-width: 991px) {
+
+    .product-roadmap {
+        margin-left: 2%;
+        margin-right: 2%;
+        padding: 3rem 2%;
+    }
+
+    .product-roadmap .roadmap-heading {
+        margin-bottom: 3rem;
+    }
+
+    .product-roadmap .roadmap-heading h2 {
+        font-size: 3rem !important;
+    }
+
+    .product-roadmap .roadmap-heading p {
+        font-size: 1.8rem;
+    }
+
+    .product-roadmap .roadmap-columns {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2.5rem;
+    }
+
+    .product-roadmap .roadmap-voting {
+        border-left: none;
+        border-top: 1px solid #ddd;
+        padding: 2.5rem 0 0;
+    }
+
+    .product-roadmap h3 {
+        font-size: 2.2rem !important;
+    }
+
+    .product-roadmap .roadmap-timeline strong {
+        font-size: 1.8rem;
+    }
+
+    .product-roadmap .roadmap-timeline p,
+    .product-roadmap .roadmap-history-link {
+        font-size: 1.5rem;
+    }
+
+    .product-roadmap .roadmap-feature-copy strong {
+        font-size: 1.7rem;
+    }
+
+    .product-roadmap .roadmap-feature-copy p {
+        font-size: 1.3rem;
+    }
+
+    .product-roadmap .roadmap-feature {
+        padding: 1rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .product-roadmap .roadmap-counter {
+        font-size: 1.2rem;
+    }
+
+    .product-roadmap .roadmap-vote-button {
+        font-size: 1.4rem !important;
+        padding: 0.5rem 0.9rem !important;
+        min-width: 6rem;
+        min-height: 3rem;
+    }
+
+    .product-roadmap .roadmap-message {
+        font-size: 1.3rem;
+    }
+}
+
+
+/* Narrow mobile screens */
+
+@media (max-width: 575px) {
+
+    .product-roadmap .roadmap-feature {
+        grid-template-columns: 2.8rem minmax(0, 1fr);
+    }
+
+    .product-roadmap .roadmap-feature-actions {
+        grid-column: 2;
+        justify-content: flex-end;
+    }
+}

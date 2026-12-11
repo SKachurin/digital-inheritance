@@ -38,3 +38,5 @@ yarn-error.log
 ###> Monitoring ###
 /monitoring/alertmanager/alertmanager.yml
 ###< Monitoring ###
+
+/content/roadmap/.votes.lock

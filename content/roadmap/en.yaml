@@ -1,0 +1,52 @@
+ui:
+  title: 'Product Roadmap'
+  subtitle: "See what we've built and help decide what comes next."
+  timeline: 'Development timeline'
+  next: "Vote for what's next"
+  history: 'View full development history on GitHub'
+  vote: Vote
+  votes: 'Total votes'
+  note: 'Your vote helps shape our priorities.'
+  thanks: 'Thank you for voting!'
+  error: 'Could not confirm your vote. Refresh the page and try again.'
+timeline:
+  - date: "2025-11"
+    title: "November 2025"
+    description: "Project starts"
+
+  - date: "2026-02"
+    title: "February 2026"
+    description: "Secure Envelopes • Activity check-ins"
+
+  - date: "2026-05"
+    title: "May 2026"
+    description: "Multi-KMS protection • Referral program"
+
+  - date: "2026-08"
+    title: "August 2026"
+    description: "Security hardening • KMS health status"
+features:
+  -
+    id: external_audit
+    icon: 'fa-solid fa-shield-halved'
+    title: 'External audit'
+    description: "I want independent verification of the system's security."
+    votes: 1
+  -
+    id: instagram
+    icon: 'fa-brands fa-instagram'
+    title: 'Connect to Instagram'
+    description: 'I want Instagram messages and last-online checks.'
+    votes: 0
+  -
+    id: encryption_api
+    icon: 'fa-solid fa-code'
+    title: 'Encryption API / MCP'
+    description: 'I want strong encryption with a simple, human-memorable password and brute-force protection.'
+    votes: 0
+  -
+    id: card_payments
+    icon: 'fa-solid fa-credit-card'
+    title: 'Visa / Mastercard subscriptions'
+    description: 'I want to pay for my subscription in fiat currency.'
+    votes: 0

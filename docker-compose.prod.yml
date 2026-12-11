@@ -78,6 +78,15 @@ services:
     volumes:
       - ~/.ssh:/root/.ssh
       - /opt/mtls:/opt/mtls:ro
+      - ./content/roadmap:/var/www/content/roadmap:rw
+    command:
+      - /bin/sh
+      - -c
+      - |
+        chown -R www-data:www-data /var/www/content/roadmap &&
+        chmod 775 /var/www/content/roadmap &&
+        chmod 664 /var/www/content/roadmap/*.yaml &&
+        exec supervisord --nodaemon -c /etc/supervisord.conf
     environment:
       PHP_MEMORY_LIMIT: 512M
       DATABASE_URL: "${DATABASE_URL}"

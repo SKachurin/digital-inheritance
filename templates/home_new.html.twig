@@ -27,6 +27,9 @@
         description: page_description,
         schema_type: 'WebPage'
     } %}
+
+    <link rel="stylesheet" href="{{ asset('css/roadmap.css') }}">
+    <script src="{{ asset('js/roadmap.js') }}" defer></script>
 {% endblock %}
 
 {% block content %}
@@ -523,6 +526,8 @@
             </div>
         </div>
     </section>
+
+    {% include 'partials/roadmap.html.twig' %}
 
     <script>
         document.addEventListener("DOMContentLoaded", function () {
