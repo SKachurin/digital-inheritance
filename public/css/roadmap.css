@@ -223,78 +223,126 @@
 }
 
 
-/* Mobile: same outer margins as FAQ, stacked columns */
+/* Mobile layout */
 
 @media (max-width: 991px) {
 
     .product-roadmap {
         margin-left: 2%;
         margin-right: 2%;
-        padding: 3rem 2%;
+        padding: 4rem 3%;
     }
 
     .product-roadmap .roadmap-heading {
-        margin-bottom: 3rem;
+        margin-bottom: 4rem;
     }
 
     .product-roadmap .roadmap-heading h2 {
-        font-size: 3rem !important;
+        font-size: 3.5rem !important;
+        font-weight: 700;
     }
 
     .product-roadmap .roadmap-heading p {
-        font-size: 1.8rem;
+        font-size: 2.2rem;
+        line-height: 1.5;
     }
 
     .product-roadmap .roadmap-columns {
         grid-template-columns: minmax(0, 1fr);
-        gap: 2.5rem;
+        gap: 3rem;
     }
 
     .product-roadmap .roadmap-voting {
         border-left: none;
         border-top: 1px solid #ddd;
-        padding: 2.5rem 0 0;
+        padding: 3rem 0 0;
     }
 
     .product-roadmap h3 {
-        font-size: 2.2rem !important;
+        font-size: 2.8rem !important;
+        margin-bottom: 2rem !important;
+    }
+
+
+    /* Development timeline */
+
+    .product-roadmap .roadmap-timeline li {
+        gap: 1.5rem;
+        padding-bottom: 2.5rem;
     }
 
     .product-roadmap .roadmap-timeline strong {
-        font-size: 1.8rem;
+        font-size: 2.3rem;
     }
 
-    .product-roadmap .roadmap-timeline p,
+    .product-roadmap .roadmap-timeline p {
+        font-size: 2rem;
+    }
+
+    .product-roadmap .roadmap-dot {
+        flex: 0 0 1.8rem;
+        width: 1.8rem;
+        height: 1.8rem;
+        font-size: 0.9rem;
+        margin-top: 0.4rem;
+    }
+
+    .product-roadmap .roadmap-timeline li:not(:last-child)::before {
+        left: calc(0.9rem - 0.5px);
+        top: 1.3rem;
+        bottom: -1.3rem;
+    }
+
     .product-roadmap .roadmap-history-link {
-        font-size: 1.5rem;
+        font-size: 1.9rem;
+    }
+
+
+    /* Feature cards */
+
+    .product-roadmap .roadmap-feature {
+        grid-template-columns: 3.5rem minmax(0, 1fr) auto;
+        padding: 1.5rem 1rem;
+        gap: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .product-roadmap .roadmap-feature-icon {
+        width: 3.5rem;
+        height: 3.5rem;
+        font-size: 2rem;
     }
 
     .product-roadmap .roadmap-feature-copy strong {
-        font-size: 1.7rem;
+        font-size: 2.2rem;
     }
 
     .product-roadmap .roadmap-feature-copy p {
-        font-size: 1.3rem;
+        font-size: 1.8rem;
+        line-height: 1.5;
     }
 
-    .product-roadmap .roadmap-feature {
-        padding: 1rem;
-        margin-bottom: 0.8rem;
+
+    /* Voting */
+
+    .product-roadmap .roadmap-feature-actions {
+        gap: 0.8rem;
     }
 
     .product-roadmap .roadmap-counter {
-        font-size: 1.2rem;
+        font-size: 1.6rem;
+        padding: 0.5rem 0.7rem;
     }
 
     .product-roadmap .roadmap-vote-button {
-        font-size: 1.4rem !important;
-        padding: 0.5rem 0.9rem !important;
-        min-width: 6rem;
-        min-height: 3rem;
+        font-size: 1.8rem !important;
+        padding: 0.7rem 1rem !important;
+        min-width: 6.5rem;
+        min-height: 4.4rem;
     }
 
     .product-roadmap .roadmap-message {
-        font-size: 1.3rem;
+        font-size: 1.7rem;
     }
 }
 
@@ -304,7 +352,7 @@
 @media (max-width: 575px) {
 
     .product-roadmap .roadmap-feature {
-        grid-template-columns: 2.8rem minmax(0, 1fr);
+        grid-template-columns: 3.5rem minmax(0, 1fr);
     }
 
     .product-roadmap .roadmap-feature-actions {
